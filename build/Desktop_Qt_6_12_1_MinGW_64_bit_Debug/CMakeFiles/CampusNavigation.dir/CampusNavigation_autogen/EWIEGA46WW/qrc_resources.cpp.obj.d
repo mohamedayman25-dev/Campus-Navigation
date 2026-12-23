@@ -1,0 +1,2 @@
+CMakeFiles/CampusNavigation.dir/CampusNavigation_autogen/EWIEGA46WW/qrc_resources.cpp.obj: \
+ C:\Users\moham\Documents\CampusNavigation_UI\CampusNavigation\build\Desktop_Qt_6_12_1_MinGW_64_bit_Debug\CampusNavigation_autogen\EWIEGA46WW\qrc_resources.cpp
